@@ -2,6 +2,12 @@
 
 Este repositório contém a resolução do desafio "Cordel Moderno", proposto pelo professor Gustavo Guanabara no curso de HTML5 e CSS3 (Curso em Vídeo). O projeto combina a literatura de cordel de Milton Duarte com técnicas avançadas de design web moderno.
 
+## 🔗 Visualizar o Projeto
+
+Acesse a versão publicada (GitHub Pages):
+
+👉 **https://kronemdev.github.io/Estudos-HTML-CSS-Projetos/**
+
 ## 🚀 Funcionalidades e Recursos
 
 * **Efeito Parallax:** Uso da propriedade `background-attachment: fixed` para travar as imagens de fundo enquanto o texto rola, criando um efeito de profundidade impressionante.
